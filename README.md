@@ -133,36 +133,38 @@ And that's it! Or you can configure each integration individually, for example:
 import ycs77 from '@ycs77/eslint-config'
 
 export default ycs77({
-  // Type of the project. 'lib' for libraries, the default is 'app'
+  /** Type of the project. 'lib' for libraries, the default is 'app' */
   type: 'lib',
 
-  // `.eslintignore` is no longer supported in Flat config, use `ignores` instead
-  // The `ignores` option in the option (first argument) is specifically treated to always be global ignores
-  // And will **extend** the config's default ignores, not override them
-  // You can also pass a function to modify the default ignores
+  /**
+   * `.eslintignore` is no longer supported in Flat config, use `ignores` instead
+   * The `ignores` option in the option (first argument) is specifically treated to always be global ignores
+   * And will **extend** the config's default ignores, not override them
+   * You can also pass a function to modify the default ignores
+   */
   ignores: [
     '**/fixtures',
     // ...globs
   ],
 
-  // Parse the `.gitignore` file to get the ignores, on by default
+  /** Parse the `.gitignore` file to get the ignores, on by default */
   gitignore: true,
 
-  // Enable stylistic formatting rules
-  stylistic: true,
+  /** Enable stylistic formatting rules */
+  // stylistic: true,
 
-  // Or customize the stylistic rules
+  /** Or customize the stylistic rules */
   stylistic: {
     indent: 2, // 4, or 'tab'
     quotes: 'single', // or 'double'
     braceStyle: 'stroustrup', // '1tbs', or 'allman'
   },
 
-  // TypeScript and Vue are auto-detected, you can also explicitly enable them:
+  /** TypeScript and Vue are autodetected, you can also explicitly enable them: */
   typescript: true,
   vue: true,
 
-  // Disable jsonc and yaml support
+  /** Disable jsonc and yaml support */
   jsonc: false,
   yaml: false,
 })
@@ -179,8 +181,10 @@ export default ycs77(
     // Configures for ycs77's config
   },
 
-  // From the second arguments they are ESLint Flat Configs
-  // you can have multiple configs
+  /**
+   * From the second arguments they are ESLint Flat Configs
+   * you can have multiple configs
+   */
   {
     files: ['**/*.ts'],
     rules: {},
