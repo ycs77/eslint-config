@@ -66,6 +66,8 @@
     "eslint-plugin-astro-explicit-wrapper": "catalog:peer",
     "eslint-plugin-erasable-syntax-only": "catalog:dev",
     "eslint-plugin-format": "catalog:dev",
+    "eslint-plugin-slop": "catalog:dev",
+    "eslint-plugin-sonarjs": "catalog:dev",
     "eslint-plugin-vue": "catalog:dev",
     "eslint-plugin-vuejs-accessibility": "catalog:dev",
     "eslint-typegen": "catalog:dev",

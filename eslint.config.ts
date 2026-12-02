@@ -10,6 +10,7 @@ export default ycs77({
   typescript: {
     erasableOnly: true,
   },
+  antislop: true,
   markdown: {
     overrides: {
       'no-dupe-keys': 'off',
